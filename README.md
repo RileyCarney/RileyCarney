@@ -16,11 +16,12 @@ IT Systems Engineer with over 8 years of experience in workflow automation, back
 - **Tools & AI:** LLMs, Agentic Development, Azure DevOps, Atlassian JIRA, SailPoint IdentityIQ, ServiceNow, Salesforce, SharePoint, Microsoft Excel, VS Code
 - **Practices:** API Integration, System Administration, Identity & Access Management (IAM), CI/CD, Agile/Scrum (CSPO)
 
-### Featured Projects & Initiatives:
+### GitHub Projects:
 
-- **ZRL Infrastructure Project (2026):** IT Lead for AI adoption across multiple ZRL initiatives—engineering agentic workflows to decrease lab turnaround times, reduce ticket SLAs, and strengthen customer support across the ZRL IT environment.
-- **Internal Analytics Toolkit (2023):** Designed SQL queries and custom PowerShell modules for proactive system monitoring and data analysis at Zoetis, reducing critical incident response times by 40%.
-- **IAM Automation System (2019):** Built custom provisioning automation tools with Java and PowerShell for SailPoint IdentityIQ, improving account accuracy, reducing manual steps, and supporting a 500,000+ object user migration.
+- **[EmbeddingDemo](https://github.com/RileyCarney/EmbeddingDemo):** Single-file Python demo exploring local text embeddings and semantic search using Hugging Face and Qwen 1.5B.
+- **[JevTools](https://github.com/RileyCarney/JevTools):** Open-source tooling and UI project built for streamlined workflows and productivity.
+- **[RC-Scripts](https://github.com/RileyCarney/RC-Scripts):** Open-source collection of personal automation, system administration, and utility scripts.
+- **[rileycarney.github.io](https://github.com/RileyCarney/rileycarney.github.io):** Source repository for my personal website and portfolio hosted on GitHub Pages.
 
 ### Certifications:
 
